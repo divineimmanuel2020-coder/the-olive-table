@@ -73,3 +73,6 @@ layer.addEventListener("submit",e=>{if(e.target.id==="demoFlowAddress"){e.preven
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!layer.hidden)close()});
 document.addEventListener("click",e=>{const b=e.target.closest("button,a");if(!b)return;const label=((b.id||"")+" "+(b.className||"")+" "+(b.textContent||"")).toLowerCase();if(/checkout|place-order|place order|continue to checkout/.test(label)){e.preventDefault();e.stopImmediatePropagation();open()}},true);
 })();
+
+// Refresh the expanded catalogue after its additional demo records are registered.
+renderMenu();renderBasket();
